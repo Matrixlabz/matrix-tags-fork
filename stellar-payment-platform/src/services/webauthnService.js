@@ -15,7 +15,7 @@ const { prisma } = require("../../prismaClient");
 const { logger } = require("../logger");
 
 // Relying Party configuration
-const RP_NAME = process.env.WEBAUTHN_RP_NAME || "Stellar Tags";
+const RP_NAME = process.env.WEBAUTHN_RP_NAME || "MatrixTags";
 const RP_ID = process.env.WEBAUTHN_RP_ID || "localhost";
 const ORIGIN = process.env.WEBAUTHN_ORIGIN || "http://localhost:5001";
 const CHALLENGE_TIMEOUT = 5 * 60 * 1000; // 5 minutes
