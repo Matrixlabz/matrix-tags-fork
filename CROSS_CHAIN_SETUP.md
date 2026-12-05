@@ -177,4 +177,4 @@ Typical costs for cross-chain payments:
 
 - Axelar Docs: https://docs.axelar.dev/
 - Stellar Docs: https://soroban.stellar.org/
-- GitHub Issues: https://github.com/Abdulazeem-code/stellar-tags/issues
+- GitHub Issues: https://github.com/Matrixlabz/matrix-tags/issues

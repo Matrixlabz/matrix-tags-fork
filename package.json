@@ -1,7 +1,15 @@
 {
-  "name": "stellar-tags-root",
+  "name": "matrix-tags-root",
   "version": "1.0.0",
   "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Matrixlabz/matrix-tags.git"
+  },
+  "homepage": "https://github.com/Matrixlabz/matrix-tags#readme",
+  "bugs": {
+    "url": "https://github.com/Matrixlabz/matrix-tags/issues"
+  },
   "scripts": {
     "start": "npm --prefix stellar-payment-platform start",
     "lint": "eslint .",

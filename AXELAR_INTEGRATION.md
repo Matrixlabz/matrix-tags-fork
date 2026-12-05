@@ -475,6 +475,6 @@ Typical cost: $5-20 depending on source chain gas prices.
 ## Support
 
 For issues or questions:
-- GitHub Issues: [stellar-tags/issues](https://github.com/Abdulazeem-code/stellar-tags/issues)
+- GitHub Issues: [matrix-tags/issues](https://github.com/Matrixlabz/matrix-tags/issues)
 - Axelar Discord: [axelar.network/discord](https://axelar.network/discord)
 - Stellar Discord: [stellar.org/discord](https://stellar.org/discord)
