@@ -1,6 +1,6 @@
 /* ==========================================================================
-   STELLAR/TAGS design system: dither ledger
-   Ink black, paper and one blue. Texture comes from ordered-dither patterns
+   MATRIX/TAGS design system: matrix dither ledger
+   Ink black, paper and emerald-mint. Texture comes from ordered-dither patterns
    built with conic gradients; motion is stepped, like a ledger ticking.
    ========================================================================== */
 
@@ -13,10 +13,10 @@
   --paper: #edebe4;
   --muted: #8a8780;
   --dim: #5c5a55;
-  --blue: #4d8dff;
-  --blue-light: #a9c8ff;
-  --blue-deep: #1b3f8f;
-  --cobalt: #2a5bd7;
+  --blue: #10e58f;
+  --blue-light: #8bf5c8;
+  --blue-deep: #0a4f37;
+  --cobalt: #087f5b;
   --danger: #ff6b5e;
   --footer: #f4f3ee;
   --footer-line: #dcdad3;
@@ -320,7 +320,7 @@ ol {
 
 .chip--button:hover {
   border-color: var(--blue);
-  background: rgba(77, 141, 255, 0.08);
+  background: rgba(16, 229, 143, 0.08);
 }
 
 .chips {
@@ -634,7 +634,7 @@ ol {
 
 .icon-button:hover {
   border-color: var(--blue);
-  background: rgba(77, 141, 255, 0.08);
+  background: rgba(16, 229, 143, 0.08);
 }
 
 .icon-button--sm {
@@ -654,7 +654,7 @@ ol {
 
 .field:focus-within {
   border-color: var(--blue);
-  box-shadow: 0 0 0 3px rgba(77, 141, 255, 0.18);
+  box-shadow: 0 0 0 3px rgba(16, 229, 143, 0.18);
 }
 
 .field.is-invalid {
@@ -1005,7 +1005,7 @@ input[type='number'] {
   inset: 9%;
   animation-duration: 26s;
   animation-direction: reverse;
-  border-color: rgba(77, 141, 255, 0.3);
+  border-color: rgba(16, 229, 143, 0.3);
 }
 
 .planet__sat {
@@ -1036,7 +1036,7 @@ input[type='number'] {
   left: 4%;
   right: 4%;
   height: 2px;
-  background: rgba(77, 141, 255, 0.55);
+  background: rgba(16, 229, 143, 0.55);
   animation: scan 4.5s ease-in-out infinite;
 }
 
@@ -1050,7 +1050,7 @@ input[type='number'] {
   background: var(--ink);
   border: 1px solid var(--line-2);
   font-size: 12px;
-  box-shadow: 6px 6px 0 rgba(77, 141, 255, 0.35);
+  box-shadow: 6px 6px 0 rgba(16, 229, 143, 0.35);
 }
 
 .dither-horizon {
@@ -1061,6 +1061,10 @@ input[type='number'] {
 .paper-section {
   background: var(--paper);
   color: var(--ink);
+}
+
+.paper-section .text-blue {
+  color: var(--cobalt);
 }
 
 .section {
@@ -1185,7 +1189,7 @@ input[type='number'] {
 .terminal {
   border: 1px solid var(--line-2);
   background: var(--ink);
-  box-shadow: 10px 10px 0 rgba(77, 141, 255, 0.22);
+  box-shadow: 10px 10px 0 rgba(16, 229, 143, 0.22);
   min-width: 0;
 }
 
@@ -2169,7 +2173,7 @@ input[type='number'] {
   min-height: 170px;
   align-content: center;
   border: 1px solid var(--line-2);
-  box-shadow: 8px 8px 0 rgba(77, 141, 255, 0.25);
+  box-shadow: 8px 8px 0 rgba(16, 229, 143, 0.25);
   background:
     conic-gradient(from 90deg at 1px 1px, transparent 75%, rgba(237, 235, 228, 0.07) 0) 0 0 / 6px 6px,
     var(--ink);
@@ -2361,7 +2365,7 @@ input[type='number'] {
 
 .kpi--accent {
   background:
-    conic-gradient(from 90deg at 2px 2px, transparent 75%, rgba(77, 141, 255, 0.22) 0) 0 0 / 6px 6px,
+    conic-gradient(from 90deg at 2px 2px, transparent 75%, rgba(16, 229, 143, 0.22) 0) 0 0 / 6px 6px,
     var(--panel);
 }
 
@@ -2505,7 +2509,7 @@ input[type='number'] {
   max-height: min(640px, calc(100vh - 32px));
   border: 1px solid var(--line-2);
   background: var(--panel);
-  box-shadow: 12px 12px 0 rgba(77, 141, 255, 0.28);
+  box-shadow: 12px 12px 0 rgba(16, 229, 143, 0.28);
 }
 
 .connect-modal__list {
@@ -2602,7 +2606,7 @@ input[type='number'] {
 .wallet-option:hover:not(:disabled),
 .wallet-option.is-selected {
   border-color: var(--blue);
-  background: rgba(77, 141, 255, 0.06);
+  background: rgba(16, 229, 143, 0.06);
 }
 
 .wallet-option:disabled {
