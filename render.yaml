@@ -1,12 +1,12 @@
 databases:
-  - name: stellar-tags-db
-    databaseName: stellar_tags
-    user: stellar_tags
+  - name: matrix-tags-db
+    databaseName: matrix_tags
+    user: matrix_tags
     plan: basic-256mb
 
 services:
   - type: web
-    name: stellar-tags-api
+    name: matrix-tags-api
     runtime: docker
     dockerfilePath: ./Dockerfile-backend
     dockerContext: .
@@ -20,7 +20,7 @@ services:
         value: /app/logs
       - key: DATABASE_URL
         fromDatabase:
-          name: stellar-tags-db
+          name: matrix-tags-db
           property: connectionString
       # Run the Horizon listener inside the API so payment requests turn to
       # "paid" without a separate worker. Keep this service at one instance:
