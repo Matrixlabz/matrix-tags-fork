@@ -27,7 +27,7 @@ const hexToRgb = (hex) => {
 export default function DitherSphere({
   resolution = 132,
   light = '#EDEBE4',
-  accent = '#4D8DFF',
+  accent = '#10E58F',
   speed = 0.12,
   className = '',
   label,

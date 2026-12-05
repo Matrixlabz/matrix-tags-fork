@@ -274,7 +274,7 @@ function App() {
             fontSize: '14px',
             fontFamily: "'Geist', system-ui, sans-serif",
           },
-          success: { iconTheme: { primary: '#4D8DFF', secondary: '#0A0A0A' } },
+          success: { iconTheme: { primary: '#10E58F', secondary: '#0A0A0A' } },
           error: { iconTheme: { primary: '#FF6B5E', secondary: '#0A0A0A' } },
         }}
       />

@@ -49,17 +49,27 @@ export default function Icon({ name, size = 18, label, className = '', strokeWid
   );
 }
 
-/** The STELLAR/TAGS pixel star mark. */
+/** The MATRIX/TAGS pixel [M] mark. */
 export function BrandMark({ size = 22, ink = 'var(--paper)', accent = 'var(--blue)' }) {
   return (
     <svg width={size} height={size} viewBox="0 0 11 11" shapeRendering="crispEdges" aria-hidden="true">
-      <rect x="5" y="0" width="1" height="11" fill={accent} />
-      <rect x="0" y="5" width="11" height="1" fill={accent} />
-      <rect x="4" y="4" width="3" height="3" fill={ink} />
-      <rect x="2" y="2" width="1" height="1" fill={ink} />
-      <rect x="8" y="8" width="1" height="1" fill={ink} />
-      <rect x="8" y="2" width="1" height="1" fill={ink} />
-      <rect x="2" y="8" width="1" height="1" fill={ink} />
+      <rect x="0" y="0" width="2" height="1" fill={accent} />
+      <rect x="0" y="1" width="1" height="1" fill={accent} />
+      <rect x="9" y="0" width="2" height="1" fill={accent} />
+      <rect x="10" y="1" width="1" height="1" fill={accent} />
+      <rect x="0" y="9" width="1" height="1" fill={accent} />
+      <rect x="0" y="10" width="2" height="1" fill={accent} />
+      <rect x="10" y="9" width="1" height="1" fill={accent} />
+      <rect x="9" y="10" width="2" height="1" fill={accent} />
+      <rect x="5" y="1" width="1" height="2" fill={accent} />
+      <rect x="5" y="8" width="1" height="2" fill={accent} />
+      <rect x="2" y="2" width="1" height="7" fill={ink} />
+      <rect x="8" y="2" width="1" height="7" fill={ink} />
+      <rect x="3" y="3" width="1" height="1" fill={ink} />
+      <rect x="4" y="4" width="1" height="1" fill={ink} />
+      <rect x="5" y="5" width="1" height="1" fill={ink} />
+      <rect x="6" y="4" width="1" height="1" fill={ink} />
+      <rect x="7" y="3" width="1" height="1" fill={ink} />
     </svg>
   );
 }
