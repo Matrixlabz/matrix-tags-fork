@@ -109,7 +109,7 @@ export default function Landing({ onNavigate, onConnectWallet, userPublicKey }) 
         <div className="container landing-nav__inner">
           <a href="#" className="brand" onClick={(event) => go(event, 'home')}>
             <BrandMark />
-            <span className="brand__word">STELLAR/TAGS</span>
+            <span className="brand__word">MATRIX/TAGS</span>
           </a>
           <nav aria-label="Site" className="landing-nav__links">
             <a href="#how">How it works</a>
@@ -148,14 +148,14 @@ export default function Landing({ onNavigate, onConnectWallet, userPublicKey }) 
           <div className="hero__copy reveal">
             <p className="eyebrow eyebrow--blue">
               <span className="dot dot--blue pulse" aria-hidden="true" />
-              Payments on Stellar, addressed by name
+              Matrixlabz · Stellar payments addressed by name
             </p>
             <h1 className="display">
               Pay a name.
               <span className="display__dim"> Not a 56-character key.</span>
             </h1>
             <p className="lede">
-              Stellar Tags maps a handle like <span className="mono text-paper">you</span> to
+              MatrixTags maps a handle like <span className="mono text-paper">you</span> to
               your wallet. Claim it once, then send and receive XLM by name, routed through a Soroban
               contract.
             </p>
@@ -171,7 +171,7 @@ export default function Landing({ onNavigate, onConnectWallet, userPublicKey }) 
               <span className="planet__scan" aria-hidden="true" />
               <div className="planet__chip mono">
                 <span className="text-dim">RESOLVED</span>
-                <span>aliphatic</span>
+                <span>matrix</span>
                 <span className="text-blue">to GAAF...LWST</span>
               </div>
             </div>
@@ -259,7 +259,7 @@ export default function Landing({ onNavigate, onConnectWallet, userPublicKey }) 
                 <span>testnet</span>
               </div>
               <pre className="terminal__body">
-                <span className="text-muted">$ curl "{API_BASE}/federation?q=aliphatic&amp;type=name"</span>
+                <span className="text-muted">$ curl "{API_BASE}/federation?q=matrix&amp;type=name"</span>
                 {'\n'}
                 <span>{'{ "account_id": "GAAF...6LWST" }'}</span>
                 {'\n'}
@@ -299,7 +299,7 @@ export default function Landing({ onNavigate, onConnectWallet, userPublicKey }) 
               <span className="brand__tile">
                 <BrandMark ink="#FFFFFF" accent="#FFFFFF" />
               </span>
-              <span className="brand__word">STELLAR/TAGS</span>
+              <span className="brand__word">MATRIX/TAGS</span>
             </a>
             <p className="site-footer__tagline">
               Payments on Stellar, addressed by name. One tag, one ledger, nobody holding your keys but
@@ -307,7 +307,7 @@ export default function Landing({ onNavigate, onConnectWallet, userPublicKey }) 
             </p>
             <a
               className="btn btn--cobalt"
-              href="https://github.com/ALIPHATICHYD/stellar-tags/releases"
+              href="https://github.com/Matrixlabz/matrix-tags/releases"
               target="_blank"
               rel="noreferrer"
             >
@@ -328,7 +328,7 @@ export default function Landing({ onNavigate, onConnectWallet, userPublicKey }) 
               <a href={`https://stellar.expert/explorer/testnet/contract/${CONTRACT_ID}`} target="_blank" rel="noreferrer">
                 Soroban router
               </a>
-              <a href="https://github.com/ALIPHATICHYD/stellar-tags" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://github.com/Matrixlabz/matrix-tags" target="_blank" rel="noreferrer">GitHub</a>
               <a href="https://developers.stellar.org/docs" target="_blank" rel="noreferrer">Stellar docs</a>
             </div>
             <div>
@@ -336,7 +336,7 @@ export default function Landing({ onNavigate, onConnectWallet, userPublicKey }) 
               <a href="#help" onClick={(event) => go(event, 'help')}>Help center</a>
               <a href="#help" onClick={(event) => go(event, 'help')}>Security</a>
               <a href="#history" onClick={(event) => go(event, 'history')}>History</a>
-              <a href="https://github.com/ALIPHATICHYD/stellar-tags/issues" target="_blank" rel="noreferrer">Report an issue</a>
+              <a href="https://github.com/Matrixlabz/matrix-tags/issues" target="_blank" rel="noreferrer">Report an issue</a>
             </div>
           </nav>
         </div>
@@ -358,7 +358,7 @@ export default function Landing({ onNavigate, onConnectWallet, userPublicKey }) 
           ))}
         </div>
         <div className="container site-footer__base mono">
-          <span>STELLAR/TAGS, AGPL-3.0</span>
+          <span>MATRIX/TAGS · Matrixlabz · GPL-3.0</span>
           <span>{'{planet:stellar} {coin:xlm} {ledger:~5s}'}</span>
         </div>
       </footer>
