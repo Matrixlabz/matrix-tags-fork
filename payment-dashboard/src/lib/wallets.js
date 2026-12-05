@@ -40,8 +40,8 @@ const lazyModules = {
     );
     return new WalletConnectModule({
       projectId: WALLETCONNECT_PROJECT_ID,
-      name: 'Stellar Tags',
-      description: 'Payments on Stellar, addressed by name.',
+      name: 'MatrixTags',
+      description: 'Payments on Stellar, addressed by name. Powered by Matrixlabz.',
       url: window.location.origin,
       icons: [`${window.location.origin}/favicon.svg`],
       method: WalletConnectAllowedMethods.SIGN,

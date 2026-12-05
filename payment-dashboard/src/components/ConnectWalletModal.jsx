@@ -192,7 +192,7 @@ export default function ConnectWalletModal({ onClose, onConnected }) {
             </div>
           )}
           <p className="connect-modal__fine">
-            Stellar Tags only asks your wallet for your public key and for signatures you approve.
+            MatrixTags only asks your wallet for your public key and for signatures you approve.
           </p>
         </div>
       </div>

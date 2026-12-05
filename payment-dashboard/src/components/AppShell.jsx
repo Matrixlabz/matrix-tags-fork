@@ -116,7 +116,7 @@ export default function AppShell({
       <aside className="shell__rail">
         <a href="#" className="brand" onClick={(event) => go(event, 'home')}>
           <BrandMark />
-          <span className="brand__word">STELLAR/TAGS</span>
+          <span className="brand__word">MATRIX/TAGS</span>
         </a>
         <nav className="rail-nav" aria-label="App">
           {NAV.map((item) => (
@@ -144,7 +144,7 @@ export default function AppShell({
         <header className="topbar">
           <a href="#" className="brand brand--compact" onClick={(event) => go(event, 'home')}>
             <BrandMark />
-            <span className="brand__word">STELLAR/TAGS</span>
+            <span className="brand__word">MATRIX/TAGS</span>
           </a>
           <div className="topbar__title">
             {eyebrow && <span className="eyebrow">{eyebrow}</span>}
