@@ -1,11 +1,11 @@
 <div align="center">
 
-# Stellar Tags
+# MatrixTags
 
-**Human-readable payment tags for the Stellar network.**
-Send to `alice*stellartags` instead of a 56-character `G...` address.
+**Human-readable payment tags for the Stellar network, built by [Matrixlabz](https://github.com/Matrixlabz).**
+Send to `alice*matrixtags` instead of a 56-character `G...` address.
 
-[![CI](https://github.com/Abdulazeem-code/stellar-tags/actions/workflows/ci.yml/badge.svg)](https://github.com/Abdulazeem-code/stellar-tags/actions/workflows/ci.yml)
+[![CI](https://github.com/Matrixlabz/matrix-tags/actions/workflows/ci.yml/badge.svg)](https://github.com/Matrixlabz/matrix-tags/actions/workflows/ci.yml)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 ![Soroban](https://img.shields.io/badge/Soroban-smart%20contracts-7B3FE4)
 ![Node](https://img.shields.io/badge/Node-22-339933?logo=node.js&logoColor=white)
@@ -17,9 +17,9 @@ Send to `alice*stellartags` instead of a 56-character `G...` address.
 
 ---
 
-## What is Stellar Tags?
+## What is MatrixTags?
 
-Stellar addresses are long and easy to get wrong. Stellar Tags lets anyone claim a
+Stellar addresses are long and easy to get wrong. MatrixTags lets anyone claim a
 short username, a **tag**, and get paid to it. Under the hood it is a full
 payment stack:
 
@@ -91,8 +91,8 @@ flowchart TD
 `wasm32-unknown-unknown` target and the [`stellar` CLI](https://developers.stellar.org/docs/tools/cli).
 
 ```bash
-git clone https://github.com/Abdulazeem-code/stellar-tags.git
-cd stellar-tags
+git clone https://github.com/Matrixlabz/matrix-tags.git
+cd matrix-tags
 ```
 
 **1. Start Postgres, Redis and the API**
@@ -180,8 +180,12 @@ TypeScript bindings still match the contract.
   deploys and writes the new contract ID into both `.env` files. Upgrades need an M-of-N
   signer group; see [Smart contracts](docs/smart-contracts.md#multisig-contract-upgrades).
 
-> ⚠️ Stellar Tags has not been audited. The ZK setup in `zk_payment/` is for tests
+> ⚠️ MatrixTags has not been audited. The ZK setup in `zk_payment/` is for tests
 > only. Do not use it with real funds.
+
+## Upstream & Contributors
+
+MatrixTags is a personalized continuation of [`Abdulazeem-code/stellar-tags`](https://github.com/Abdulazeem-code/stellar-tags), retaining the full original git commit history and contributor credits.
 
 ## Contributing
 

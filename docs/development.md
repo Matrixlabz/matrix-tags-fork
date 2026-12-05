@@ -1,6 +1,6 @@
 # Development guide
 
-Running Stellar Tags locally: Docker Compose profiles, the database, seed data, tests and deployment.
+Running MatrixTags locally: Docker Compose profiles, the database, seed data, tests and deployment.
 
 > Back to the [README](../README.md).
 
