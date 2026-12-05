@@ -183,11 +183,7 @@ TypeScript bindings still match the contract.
 > ⚠️ MatrixTags has not been audited. The ZK setup in `zk_payment/` is for tests
 > only. Do not use it with real funds.
 
-## Upstream & Contributors
-
-MatrixTags is a personalized continuation of [`Abdulazeem-code/stellar-tags`](https://github.com/Abdulazeem-code/stellar-tags) (and [`Matrixlabz/stellar-tags`](https://github.com/Matrixlabz/stellar-tags)), retaining the full original git commit history, contributor network, and all **159** original contributors.
-
-See [CONTRIBUTORS.md](CONTRIBUTORS.md) for the complete contributor roster.
+## Contributors
 
 <a href="https://github.com/Matrixlabz/matrix-tags/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=Matrixlabz/matrix-tags" alt="MatrixTags Contributors" />
