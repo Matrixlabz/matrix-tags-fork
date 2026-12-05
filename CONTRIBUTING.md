@@ -1,5 +1,7 @@
 # Contributing
 
+Welcome to [MatrixTags](https://github.com/Matrixlabz/matrix-tags). All contributors carried forward from upstream are recognized in [CONTRIBUTORS.md](CONTRIBUTORS.md).
+
 ## Pre-commit hooks
 
 This repo uses [Husky](https://typicode.github.io/husky/) to run checks before each commit (`.husky/pre-commit`):
