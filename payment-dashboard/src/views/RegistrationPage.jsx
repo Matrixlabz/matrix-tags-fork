@@ -306,7 +306,7 @@ function RegistrationPage({ userPublicKey, onConnectWallet, onRegistered, onDone
       <aside className="card preview">
         <span className="eyebrow">Preview</span>
         <div className="preview__card dither-frame">
-          <span className="mono text-dim">STELLAR/TAGS</span>
+          <span className="mono text-dim">MATRIX/TAGS</span>
           <strong className="preview__tag mono">{full}</strong>
           <span className="mono text-blue">
             {userPublicKey ? formatShortAddress(userPublicKey) : 'G... your wallet'}

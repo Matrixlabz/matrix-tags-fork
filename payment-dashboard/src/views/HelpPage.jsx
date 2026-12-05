@@ -38,7 +38,7 @@ const FAQ = [
   {
     topic: 'wallets',
     q: 'Do you hold my keys?',
-    a: 'No. Stellar Tags only ever asks your wallet for your public key and for signatures you approve one by one.',
+    a: 'No. MatrixTags only ever asks your wallet for your public key and for signatures you approve one by one.',
   },
   {
     topic: 'payments',
@@ -164,7 +164,7 @@ function HelpPage({ onNavigate }) {
             <p className="muted">Open an issue with what you tried and the transaction hash if there is one.</p>
             <a
               className="btn btn--ghost btn--block"
-              href="https://github.com/ALIPHATICHYD/stellar-tags/issues/new"
+              href="https://github.com/Matrixlabz/matrix-tags/issues/new"
               target="_blank"
               rel="noreferrer"
             >

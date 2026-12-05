@@ -208,7 +208,7 @@ function PayPage({ userPublicKey, onConnectWallet }) {
           <h2 className="h3">Payment link not available</h2>
           <p className="notice notice--error">{error || 'This payment link is not valid.'}</p>
           <a className="btn btn--ghost" href="/">
-            Go to Stellar Tags
+            Go to MatrixTags
           </a>
         </section>
       </div>
@@ -368,7 +368,7 @@ function PayPage({ userPublicKey, onConnectWallet }) {
           ) : sent ? (
             <div className="notice notice--ok" role="status">
               Payment sent.{' '}
-              {details.requestId ? 'Waiting for Stellar Tags to confirm it, this takes a few seconds. ' : ''}
+              {details.requestId ? 'Waiting for MatrixTags to confirm it, this takes a few seconds. ' : ''}
               <a href={explorerTx(phase.hash)} target="_blank" rel="noopener noreferrer">
                 View transaction
               </a>
